@@ -1,0 +1,421 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Qt-Contexts: true\n"
+"Language: et\n"
+"Last-Translator: Rauno Salupere <rauno.salupere@gmail.com>\n"
+"Language-Team: Estonian <https://hosted.weblate.org/projects/jasp/"
+"jaspvisualmodeling-qml/et/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"PO-Revision-Date: 2026-12-23 18:51+0000\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+msgctxt "Description|"
+msgid "Visual Modeling"
+msgstr "Visuaalne modelleerimine"
+
+msgctxt "Description|"
+msgid "Flexplot"
+msgstr "Flexplot"
+
+msgctxt "Description|"
+msgid "Linear Modeling"
+msgstr "Lineaarne modelleerimine"
+
+msgctxt "Description|"
+msgid "Mixed Modeling"
+msgstr "Segamudelitega modelleerimine"
+
+msgctxt "Description|"
+msgid "Generalized Linear Modeling"
+msgstr "Üldistatud lineaarne modelleerimine"
+
+msgctxt "glinmod|"
+msgid "Dependent Variable"
+msgstr "Sõltuv tunnus"
+
+msgctxt "glinmod|"
+msgid "Independent Variable(s)"
+msgstr "Sõltumatu(d) tunnus(ed)"
+
+msgctxt "glinmod|"
+msgid "Distribution family"
+msgstr "Jaotuspere"
+
+msgctxt "glinmod|"
+msgid "Interaction terms"
+msgstr "Interaktsiooniliikmed"
+
+msgctxt "glinmod|"
+msgid "Components"
+msgstr "Komponendid"
+
+msgctxt "glinmod|"
+msgid "Model terms"
+msgstr "Mudeli liikmed"
+
+msgctxt "glinmod|"
+msgid "Results Displays"
+msgstr "Tulemuste kuvamine"
+
+msgctxt "glinmod|"
+msgid "Plots"
+msgstr "Graafikud"
+
+msgctxt "glinmod|"
+msgid "Model plot"
+msgstr "Mudeli graafik"
+
+msgctxt "glinmod|"
+msgid "Univariates"
+msgstr "Ühemõõtmelised jaotused"
+
+msgctxt "glinmod|"
+msgid "Estimation"
+msgstr "Hindamine"
+
+msgctxt "glinmod|"
+msgid "Show parameter Estimates"
+msgstr "Näita parameetrite hinnanguid"
+
+msgctxt "glinmod|"
+msgid "Plot Controls"
+msgstr "Graafiku juhtelemendid"
+
+msgctxt "glinmod|"
+msgid "Point controls"
+msgstr "Punktide seaded"
+
+msgctxt "glinmod|"
+msgid "Point transparency"
+msgstr "Punktide läbipaistvus"
+
+msgctxt "glinmod|"
+msgid "Jitter in X"
+msgstr "Hajutus X-teljel"
+
+msgctxt "glinmod|"
+msgid "Jitter in Y"
+msgstr "Hajutus Y-teljel"
+
+msgctxt "glinmod|"
+msgid "Aesthetics"
+msgstr "Välimus"
+
+msgctxt "glinmod|"
+msgid "GGplot theme"
+msgstr "GGploti teema"
+
+msgctxt "glinmod|"
+msgid "Ghost lines"
+msgstr "Varijooned"
+
+msgctxt "linmod|"
+msgid "Dependent Variable"
+msgstr "Sõltuv tunnus"
+
+msgctxt "linmod|"
+msgid "Independent Variable(s)"
+msgstr "Sõltumatu(d) tunnus(ed)"
+
+msgctxt "linmod|"
+msgid "Model Terms"
+msgstr "Mudeli liikmed"
+
+msgctxt "linmod|"
+msgid "Components"
+msgstr "Komponendid"
+
+msgctxt "linmod|"
+msgid "Model terms"
+msgstr "Mudeli liikmed"
+
+msgctxt "linmod|"
+msgid "Visual Fitting"
+msgstr "Visuaalne sobitamine"
+
+msgctxt "linmod|"
+msgid "Fitted line (scatterplots)"
+msgstr "Sobitatud joon (hajuvusdiagrammid)"
+
+msgctxt "linmod|"
+msgid "Results Displays"
+msgstr "Tulemuste kuvamine"
+
+msgctxt "linmod|"
+msgid "Plots"
+msgstr "Graafikud"
+
+msgctxt "linmod|"
+msgid "Model plot"
+msgstr "Mudeli graafik"
+
+msgctxt "linmod|"
+msgid "Univariate"
+msgstr "Ühemõõtmeline"
+
+msgctxt "linmod|"
+msgid "Diagnostics"
+msgstr "Diagnostika"
+
+msgctxt "linmod|"
+msgid "Added variable plot"
+msgstr "Lisatud tunnuse graafik"
+
+msgctxt "linmod|"
+msgid "Estimation"
+msgstr "Hindamine"
+
+msgctxt "linmod|"
+msgid "Show model comparisons"
+msgstr "Näita mudelite võrdlusi"
+
+msgctxt "linmod|"
+msgid "Report means"
+msgstr "Esita keskmised"
+
+msgctxt "linmod|"
+msgid "Show mean differences"
+msgstr "Näita keskmiste erinevusi"
+
+msgctxt "linmod|"
+msgid "Show slopes/intercepts"
+msgstr "Näita tõuse/vabaliikmeid"
+
+msgctxt "linmod|"
+msgid "Show 95% intervals"
+msgstr "Näita 95% vahemikke"
+
+msgctxt "linmod|"
+msgid "Show p-values"
+msgstr "Näita p-väärtusi"
+
+msgctxt "linmod|"
+msgid "Plot Controls"
+msgstr "Graafiku juhtelemendid"
+
+msgctxt "linmod|"
+msgid "Point controls"
+msgstr "Punktide seaded"
+
+msgctxt "linmod|"
+msgid "Point transparency"
+msgstr "Punktide läbipaistvus"
+
+msgctxt "linmod|"
+msgid "Jitter in X"
+msgstr "Hajutus X-teljel"
+
+msgctxt "linmod|"
+msgid "Jitter in Y"
+msgstr "Hajutus Y-teljel"
+
+msgctxt "linmod|"
+msgid "Aesthetics"
+msgstr "Välimus"
+
+msgctxt "linmod|"
+msgid "GGplot theme"
+msgstr "GGploti teema"
+
+msgctxt "linmod|"
+msgid "Convert to grayscale"
+msgstr "Teisenda halltoonidesse"
+
+msgctxt "linmod|"
+msgid "Ghost lines"
+msgstr "Varijooned"
+
+msgctxt "mixedmod|"
+msgid "Dependent Variable"
+msgstr "Sõltuv tunnus"
+
+msgctxt "mixedmod|"
+msgid "Independent Variable(s)"
+msgstr "Sõltumatu(d) tunnus(ed)"
+
+msgctxt "mixedmod|"
+msgid "Random"
+msgstr "Juhuslik"
+
+msgctxt "mixedmod|"
+msgid "Model Builder"
+msgstr "Mudeli koostaja"
+
+msgctxt "mixedmod|"
+msgid "Components"
+msgstr "Komponendid"
+
+msgctxt "mixedmod|"
+msgid "Fixed terms"
+msgstr "Fikseeritud liikmed"
+
+msgctxt "mixedmod|"
+msgid "Results Displays"
+msgstr "Tulemuste kuvamine"
+
+msgctxt "mixedmod|"
+msgid "Plots"
+msgstr "Graafikud"
+
+msgctxt "mixedmod|"
+msgid "Model plot"
+msgstr "Mudeli graafik"
+
+msgctxt "mixedmod|"
+msgid "Univariate plots"
+msgstr "Ühemõõtmelised graafikud"
+
+msgctxt "mixedmod|"
+msgid "Diagnostics"
+msgstr "Diagnostika"
+
+msgctxt "mixedmod|"
+msgid "Estimation"
+msgstr "Hindamine"
+
+msgctxt "mixedmod|"
+msgid "Report fixed effects"
+msgstr "Esita fikseeritud efektid"
+
+msgctxt "mixedmod|"
+msgid "Report random effects"
+msgstr "Esita juhuslikud efektid"
+
+msgctxt "mixedmod|"
+msgid "Plot Controls"
+msgstr "Graafiku juhtelemendid"
+
+msgctxt "mixedmod|"
+msgid "Point controls"
+msgstr "Punktide seaded"
+
+msgctxt "mixedmod|"
+msgid "Point transparency"
+msgstr "Punktide läbipaistvus"
+
+msgctxt "mixedmod|"
+msgid "Jitter in X"
+msgstr "Hajutus X-teljel"
+
+msgctxt "mixedmod|"
+msgid "Jitter in Y"
+msgstr "Hajutus Y-teljel"
+
+msgctxt "mixedmod|"
+msgid "Other parameters"
+msgstr "Muud parameetrid"
+
+msgctxt "mixedmod|"
+msgid "GGplot theme"
+msgstr "GGploti teema"
+
+msgctxt "mixedmod|"
+msgid "Number of clusters"
+msgstr "Klastrite arv"
+
+msgctxt "Description|"
+msgid "Graphically explore the dependencies between variables"
+msgstr "Uuri graafiliselt tunnustevahelisi sõltuvusi"
+
+msgctxt "linmod|"
+msgid "Add as a polynomial"
+msgstr "Lisa polünoomina"
+
+msgctxt "mixedmod|"
+msgid "Add as a random effect"
+msgstr "Lisa juhusliku efektina"
+
+msgctxt "glinmod|"
+msgid "Normal"
+msgstr "Normaalne"
+
+msgctxt "glinmod|"
+msgid "Logistic"
+msgstr "Logistiline jaotus"
+
+msgctxt "glinmod|"
+msgid "Poisson"
+msgstr "Poisson"
+
+msgctxt "glinmod|"
+msgid "Gamma"
+msgstr "Gamma"
+
+msgctxt "glinmod|"
+msgid "JASP"
+msgstr "JASP"
+
+msgctxt "glinmod|"
+msgid "Black and white"
+msgstr "Mustvalge"
+
+msgctxt "glinmod|"
+msgid "Minimal"
+msgstr "Minimaalne"
+
+msgctxt "glinmod|"
+msgid "Classic"
+msgstr "Klassikaline"
+
+msgctxt "glinmod|"
+msgid "Dark"
+msgstr "Tume"
+
+msgctxt "linmod|"
+msgid "Regression"
+msgstr "Regressioon"
+
+msgctxt "linmod|"
+msgid "Quadratic"
+msgstr "Ruutfunktsioon"
+
+msgctxt "linmod|"
+msgid "Cubic"
+msgstr "Kuupfunktsioon"
+
+msgctxt "linmod|"
+msgid "JASP"
+msgstr "JASP"
+
+msgctxt "linmod|"
+msgid "Black and white"
+msgstr "Mustvalge"
+
+msgctxt "linmod|"
+msgid "Minimal"
+msgstr "Minimaalne"
+
+msgctxt "linmod|"
+msgid "Classic"
+msgstr "Klassikaline"
+
+msgctxt "linmod|"
+msgid "Dark"
+msgstr "Tume"
+
+msgctxt "mixedmod|"
+msgid "JASP"
+msgstr "JASP"
+
+msgctxt "mixedmod|"
+msgid "Black and white"
+msgstr "Mustvalge"
+
+msgctxt "mixedmod|"
+msgid "Minimal"
+msgstr "Minimaalne"
+
+msgctxt "mixedmod|"
+msgid "Classic"
+msgstr "Klassikaline"
+
+msgctxt "mixedmod|"
+msgid "Dark"
+msgstr "Tume"
+
+msgctxt "glinmod|"
+msgid "Negative binomial"
+msgstr "Negatiivne binoomjaotus"
